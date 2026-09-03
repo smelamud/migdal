@@ -68,7 +68,7 @@
         <dependency>
             <groupId>com.github.jknack</groupId>
             <artifactId>handlebars-springmvc</artifactId>
-            <version>4.1.2</version>
+            <version>4.5.3</version>
         </dependency>
         <dependency>
             <groupId>com.ibm.icu</groupId>
